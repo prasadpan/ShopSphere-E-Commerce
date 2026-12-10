@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <rect width="640" height="420" rx="28" fill="#EFF6FF"/>
+  <circle cx="520" cy="95" r="70" fill="#DBEAFE"/>
+  <circle cx="110" cy="340" r="55" fill="#E0E7FF"/>
+  <rect x="140" y="95" width="360" height="230" rx="24" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="3"/>
+  <rect x="175" y="135" width="130" height="150" rx="16" fill="#2563EB"/>
+  <path d="M215 155C215 141.193 226.193 130 240 130C253.807 130 265 141.193 265 155" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="240" cy="210" r="22" fill="#93C5FD"/>
+  <rect x="330" y="145" width="135" height="20" rx="10" fill="#1E293B"/>
+  <rect x="330" y="182" width="105" height="14" rx="7" fill="#64748B"/>
+  <rect x="330" y="210" width="120" height="14" rx="7" fill="#94A3B8"/>
+  <rect x="330" y="248" width="110" height="36" rx="10" fill="#2563EB"/>
+  <text x="385" y="271" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="14" font-weight="bold">ShopSphere</text>
+</svg>

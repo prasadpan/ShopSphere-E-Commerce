@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#F1F5F9"/>
+  <rect x="150" y="90" width="100" height="90" rx="16" fill="#CBD5E1"/>
+  <path d="M175 110C175 96.193 186.193 85 200 85C213.807 85 225 96.193 225 110" stroke="#64748B" stroke-width="6" stroke-linecap="round"/>
+  <text x="200" y="220" text-anchor="middle" fill="#64748B" font-family="Arial, sans-serif" font-size="16" font-weight="bold">ShopSphere Product</text>
+</svg>
